@@ -36,6 +36,37 @@ const products = [
 
 ];
 
+//13/03
+
+const products = [
+    {id:1,name:"pen",price:10},
+    {id:2, name:"Book",price:50},
+    {id:3,name:"Laptop",price:50000}
+    
+    ];
+
+
+products.forEach(p => {
+    console.log(p.name);
+} );
+
+
+const getproductwithid = products.find(p =>p.id ===2)
+console.log(getproductwithid);
+
+products.forEach(p => {
+    console.log(p.price);
+});
+
+const getnameonly = products.map(p => p.name);
+console.log(getnameonly);
+
+
+    
+    
+    
+    
+    
 
 
 
